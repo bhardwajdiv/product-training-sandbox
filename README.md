@@ -7,3 +7,4 @@ The goal of this project is to simulate a production environment where Product A
 - [ ] 100% of features linked to GitHub Issues.
 - [ ] No code merged without a Peer Review (Pull Request).
 - [ ] Documentation updated in real-time.
+- [ ] Footer contains a functional 'Contact Us' link.
